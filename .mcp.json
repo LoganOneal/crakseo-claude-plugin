@@ -1,15 +1,15 @@
 {
   "mcpServers": {
     "crakseo-seo": {
-      "type": "streamableHttp",
+      "type": "http",
       "url": "https://crakseo.com/mcp/seo"
     },
     "crakseo-search-console": {
-      "type": "streamableHttp",
+      "type": "http",
       "url": "https://crakseo.com/mcp/search-console"
     },
     "crakseo-url-indexing": {
-      "type": "streamableHttp",
+      "type": "http",
       "url": "https://crakseo.com/mcp/url-indexing"
     }
   }
